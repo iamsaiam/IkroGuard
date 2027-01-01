@@ -1,0 +1,26 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- "Aegis" palette - dark -->
+    <color name="ik_bg">#0B1020</color>
+    <color name="ik_surface">#131A2E</color>
+    <color name="ik_surface_high">#1B2440</color>
+    <color name="ik_outline">#28324F</color>
+
+    <color name="ik_primary">#3DD6A3</color>
+    <color name="ik_on_primary">#042519</color>
+    <color name="ik_primary_container">#11392F</color>
+    <color name="ik_on_primary_container">#B4F2DA</color>
+    <color name="ik_primary_glow">#3DD6A3</color>
+
+    <color name="ik_warning">#FFB547</color>
+    <color name="ik_warning_container">#3A2A0B</color>
+    <color name="ik_danger">#FF6B87</color>
+    <color name="ik_danger_container">#3B1220</color>
+    <color name="ik_info">#8C9BFF</color>
+    <color name="ik_info_container">#1A2050</color>
+
+    <color name="ik_text">#EEF1FA</color>
+    <color name="ik_text_secondary">#A6AFC8</color>
+    <color name="ik_text_tertiary">#747E9B</color>
+    <color name="ik_scrim">#CC000000</color>
+</resources>

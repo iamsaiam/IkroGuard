@@ -1,0 +1,67 @@
+{
+  "project_info": {
+    "project_number": "678770340961",
+    "project_id": "native-projects-29bdd",
+    "storage_bucket": "native-projects-29bdd.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:678770340961:android:26a9913d889add6945e620",
+        "android_client_info": {
+          "package_name": "com.aroet.arousik"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC5SFjYH92HqflkVC6FPtSaVEvgetztKF8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:678770340961:android:738f04170f99b67345e620",
+        "android_client_info": {
+          "package_name": "com.aroet.deenalislam"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC5SFjYH92HqflkVC6FPtSaVEvgetztKF8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:678770340961:android:509326b92932f2fa45e620",
+        "android_client_info": {
+          "package_name": "com.aroet.ikroguard"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC5SFjYH92HqflkVC6FPtSaVEvgetztKF8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
